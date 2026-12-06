@@ -5,7 +5,7 @@
 - 🔭 Building **LocalMesh AI** — a privacy-first platform that lets an Android app drive local LLMs (LM Studio / Ollama) on your own PC
 - 🧠 Trained **CaptionAI** — a CLIP + GRPO captioning model that beats larger models on Flickr8K, CPU-only
 - 🕵️ Shipped **Dark Pattern Hunter** — a Chrome extension + VLM stack detecting 18 dark-pattern categories on real websites
-- 📫 How to reach me: [email placeholder] · [LinkedIn placeholder] · [X/Twitter placeholder]
+- 📫 How to reach me: [m.hamza.mushtaq.14@gmail.com](mailto:m.hamza.mushtaq.14@gmail.com) · [LinkedIn](https://www.linkedin.com/in/muhammad-hamza-mushtaq-93b47428b/)
 
 ---
 
@@ -47,10 +47,12 @@
 
 ### 📊 GitHub stats
 
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=EquityAviator&show_icons=true&hide_border=true&include_all_commits=true&count_private=true" alt="Hamza's GitHub stats" height="160" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=EquityAviator&layout=compact&hide_border=true&langs_count=8" alt="Top languages" height="160" />
-</p>
+<table>
+  <tr>
+    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=EquityAviator&theme=github" alt="GitHub stats"></td>
+    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=EquityAviator&theme=github" alt="Top languages by commits"></td>
+  </tr>
+</table>
 
 ---
 
@@ -64,8 +66,8 @@
 
 ### 🤝 Let's connect
 
-<a href="https://mhamzamushtaqv1.space-z.ai/"><img src="https://img.shields.io/badge/Portfolio-mhamzamushtaqv1-24292e?style=flat-square&logo=github" alt="Portfolio"></a>
-<a href="https://www.linkedin.com/in/[linkedin-handle]"><img src="https://img.shields.io/badge/LinkedIn-[your-handle]-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-<a href="mailto:[your-email]"><img src="https://img.shields.io/badge/Email-[your@email.com]-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
+<a href="https://mhamzamushtaqv1.space-z.ai/"><img src="https://img.shields.io/badge/Portfolio-mhamzamushtaqv1-24292e?style=flat-square&logo=github&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/muhammad-hamza-mushtaq-93b47428b/"><img src="https://img.shields.io/badge/LinkedIn-muhammad%20hamza%20mushtaq-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+<a href="mailto:m.hamza.mushtaq.14@gmail.com"><img src="https://img.shields.io/badge/Gmail-m.hamza.mushtaq.14%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email"></a>
 
 *Open to AI/ML engineering and full-stack roles — remote-friendly.*
